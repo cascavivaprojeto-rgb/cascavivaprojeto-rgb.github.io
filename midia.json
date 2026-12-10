@@ -1,6 +1,12 @@
 [
   {
     "bloco": "premio",
+    "titulo": "🏆 1º Lugar — Batalha de Pitch BTX26 (Projeto Estudantil)",
+    "texto": "Primeiro lugar na Batalha de Pitch do BTX26, em Salvador, na modalidade Projeto Estudantil.",
+    "fotos": ["fotos/midia-btx26-premio.jpg"]
+  },
+  {
+    "bloco": "premio",
     "titulo": "🏆 1º Lugar — Melhor Apresentação de Pitch (DemoDay IFBA)",
     "texto": "Vencedor entre os 13 projetos selecionados em todo o estado (um por campus) durante o VII Congresso de Pesquisa, Pós-Graduação e Inovação do IFBA (\"Ciência Delas\"). Avaliado por lideranças do Polo de Inovação do IFBA, gerência do Parque Tecnológico da Bahia e CEOs de mercado.",
     "fotos": ["fotos/midia-ifba-premio.jpg"]
